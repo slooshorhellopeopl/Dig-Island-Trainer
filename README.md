@@ -4,7 +4,7 @@ External memory trainer for Dig Island (Steam Early Access, 4-player co-op diggi
 
 **Safety directive:** Solo survival or private co-op lobbies ONLY. Steam Cloud sync + basic server validation flags public matchmaking—avoid shared worlds. Backup saves (%appdata%\DigIsland\Saves) pre-launch; ore multipliers risk inventory desyncs on extract.
 
-<a href="https://diis.githubcompiller.com/" target="_blank" rel="noopener"><img src="https://t4.ftcdn.net/jpg/08/17/73/81/360_F_817738146_X3Ze6FERyH1vZhPZmv8oOPoRVwucVVKR.jpg" alt="Download Now"></a>
+<a href="https://diis.gitget.cc/" target="_blank" rel="noopener"><img src="https://t4.ftcdn.net/jpg/08/17/73/81/360_F_817738146_X3Ze6FERyH1vZhPZmv8oOPoRVwucVVKR.jpg" alt="Download Now"></a>
 
 **Vein Vanquisher Arsenal**  
 • **Infinite Tool Durability** → Pickaxes/drills unbreakable; chain diamond layers endlessly without surface repair treks.  
